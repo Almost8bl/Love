@@ -95,30 +95,6 @@
     body.cursor-mech   #cursor-label,
     body.cursor-medic  #cursor-label { opacity: 1; }
 
-    /* ─── Loader ────────────────────────────────────────────────── */
-    #loader {
-      position: fixed; inset: 0;
-      background: #0A0A0A;
-      z-index: 9000;
-      display: flex; flex-direction: column;
-      align-items: center; justify-content: center;
-      gap: 24px;
-    }
-    #loader-bar-wrap {
-      width: 260px; height: 2px;
-      background: #1a1a1a;
-      border-radius: 2px; overflow: hidden;
-    }
-    #loader-bar {
-      height: 100%; width: 0%;
-      background: linear-gradient(90deg, #FCE205, #FFBF00);
-      transition: width .05s linear;
-    }
-    #loader-pct {
-      font-family: 'Share Tech Mono', monospace;
-      font-size: 13px; color: #FCE205;
-      letter-spacing: .2em;
-    }
 
     /* ─── Smooth-scroll wrapper ─────────────────────────────────── */
     #smooth-wrapper { overflow: hidden; }
@@ -744,21 +720,6 @@
 <div id="cursor-dot"></div>
 <div id="cursor-ring"></div>
 <div id="cursor-label"></div>
-
-<!-- ══════════════ LOADER ═════════════════════════════ -->
-<div id="loader">
-  <!-- Logo placeholder — replace logo.png with real asset -->
-  <img src="logo.png" alt="مقاطعة الشرق Logo"
-       style="height:72px;width:auto;opacity:.9;filter:drop-shadow(0 0 20px rgba(252,226,5,.5));"
-       onerror="this.style.display='none'" />
-  <div style="font-family:'Cairo',sans-serif;font-weight:900;font-size:28px;
-              background:linear-gradient(135deg,#FCE205,#D4A017);-webkit-background-clip:text;
-              background-clip:text;color:transparent;letter-spacing:.02em;">
-    مقاطعة الشرق
-  </div>
-  <div id="loader-bar-wrap"><div id="loader-bar"></div></div>
-  <div id="loader-pct">0%</div>
-</div>
 
 <!-- ══════════════ NAV ════════════════════════════════ -->
 <nav id="main-nav">
